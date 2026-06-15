@@ -1,0 +1,41 @@
+{
+  "dataset": "Power Consumption of Tetouan City",
+  "uci_dataset_id": 849,
+  "instances": 52417,
+  "sampling_interval_minutes": 10,
+  "distribution_zones": 3,
+  "weather_features": [
+    "Temperature",
+    "Humidity",
+    "Wind Speed",
+    "general diffuse flows",
+    "diffuse flows"
+  ],
+  "source_paper": {
+    "title": "Comparison of Machine Learning Algorithms for the Power Consumption Prediction: Case Study of Tetouan City",
+    "doi": "10.1109/IRSEC.2018.8703007",
+    "reported_best_model": "Random Forest",
+    "evaluation_metrics": [
+      "RMSE",
+      "MAE"
+    ],
+    "reported_train_test_split": "75/25",
+    "reported_repeated_runs": 9
+  },
+  "probabilistic_extension": {
+    "quantiles": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "nominal_interval_coverage": 0.8,
+    "evaluation_metrics": [
+      "MAE",
+      "RMSE",
+      "pinball loss",
+      "empirical interval coverage",
+      "mean interval width"
+    ]
+  },
+  "source": "https://archive.ics.uci.edu/dataset/849/power+consumption+of+tetouan+city"
+}
